@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f0e6">
+  <title>Menü · Köşe Kahve Atölyesi</title>
+  <meta name="description" content="Köşe Kahve Atölyesi menüsü: sıcak ve soğuk kahveler, demleme kahveler, çaylar, günlük tatlılar ve ekşi mayalı atıştırmalıklar.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400..700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/ortak.js"></script>
+  <script type="module" src="/js/menu.js"></script>
+</head>
+<body>
+  <a class="atla-baglanti" href="#ana-icerik">İçeriğe geç</a>
+
+  <header class="ust-bilgi" data-ust-bilgi>
+    <div class="kapsayici ust-bilgi__ic">
+      <a class="logo" href="/" aria-label="Köşe Kahve Atölyesi, ana sayfa">
+        <svg class="logo__isaret" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect class="logo__zemin" x="1" y="1" width="38" height="38" rx="11" fill="#2b1d14"/>
+          <path d="M8.5 20V12.5a4 4 0 0 1 4-4H20" fill="none" stroke="#e0a477" stroke-width="2.6" stroke-linecap="round"/>
+          <g transform="rotate(-32 24 24)">
+            <ellipse cx="24" cy="24" rx="7.6" ry="10.2" fill="#b5652b"/>
+            <path d="M24 14.2c-3.2 3.4-3.2 6.4 0 9.8s3.2 6.4 0 9.8" fill="none" stroke="#2b1d14" stroke-width="2.1" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <span class="logo__metin" aria-hidden="true">
+          <span class="logo__ad">Köşe Kahve</span>
+          <span class="logo__alt">Atölyesi</span>
+        </span>
+      </a>
+
+      <button class="menu-dugmesi" type="button" aria-expanded="false" aria-controls="ana-nav" data-menu-dugmesi>
+        <span class="ekran-okuyucu">Menüyü aç</span>
+        <span class="menu-dugmesi__cizgi" aria-hidden="true"></span>
+      </button>
+
+      <nav class="ana-nav" id="ana-nav" aria-label="Ana menü">
+        <ul class="ana-nav__liste">
+          <li><a class="ana-nav__baglanti" href="/">Ana Sayfa</a></li>
+          <li><a class="ana-nav__baglanti" href="/menu.html">Menü</a></li>
+          <li><a class="ana-nav__baglanti" href="/masa.html">Masadan Sipariş</a></li>
+          <li><a class="ana-nav__baglanti" href="/hakkimizda.html">Hakkımızda</a></li>
+          <li><a class="dugme dugme--birincil dugme--kucuk ana-nav__cta" href="/siparis.html">Online Sipariş</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="ana-icerik">
+    <section class="sayfa-basligi" aria-labelledby="sayfa-baslik">
+      <div class="kapsayici">
+        <p class="ust-baslik">Menü</p>
+        <h1 id="sayfa-baslik">Bugün fincanınızda <span class="vurgulu-kelime">ne olsun?</span></h1>
+        <p class="giris-metni">Haftalık kavrulan çekirdekler, her sabah pişen tatlılar ve ekşi mayalı atıştırmalıklar. Fiyatlara KDV dahildir.</p>
+
+        <h2 class="siparis-yollari__baslik">Sipariş vermek için</h2>
+        <div class="siparis-yollari">
+          <div class="siparis-yolu">
+            <span class="siparis-yolu__simge" aria-hidden="true">
+              <svg class="simge" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+            </span>
+            <h3>Gel-al</h3>
+            <p>Online sipariş verin, teslim saatini seçin; hazır olduğunda gelip alın.</p>
+            <a class="dugme dugme--birincil dugme--kucuk" href="/siparis.html">
+              Online sipariş ver
+              <svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+          <div class="siparis-yolu siparis-yolu--koyu">
+            <span class="siparis-yolu__simge" aria-hidden="true">
+              <svg class="simge" viewBox="0 0 24 24"><path d="M4 9h16M6 9v11M18 9v11M3 9l1.5-4h15L21 9"/></svg>
+            </span>
+            <h3>Masadaysanız</h3>
+            <p>Masanızın numarasını seçin, sipariş doğrudan masanıza gelsin; hesabı da kalkarken telefondan ödersiniz.</p>
+            <a class="dugme dugme--birincil dugme--kucuk" href="/masa.html">
+              Masadan sipariş ver
+              <svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum bolum--sik" aria-labelledby="menu-baslik" data-menu-uygulamasi>
+      <div class="kapsayici">
+        <h2 class="ekran-okuyucu" id="menu-baslik">Menüdeki ürünler</h2>
+
+        <div class="menu-ust">
+          <div class="arama-kutusu" role="search">
+            <label class="ekran-okuyucu" for="menu-arama">Menüde ara</label>
+            <svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input class="girdi" id="menu-arama" type="search" placeholder="Ara: latte, cheesecake, vegan…" autocomplete="off" spellcheck="false" enterkeyhint="search" data-menu-arama>
+          </div>
+          <p class="menu-sonuc" aria-live="polite" data-menu-sonuc></p>
+        </div>
+
+        <div class="menu-arac-cubugu">
+          <div class="cipler" role="group" aria-label="Kategoriye göre filtrele" data-menu-cipler>
+            <span class="iskelet iskelet--cip" aria-hidden="true"></span>
+            <span class="iskelet iskelet--cip" aria-hidden="true"></span>
+            <span class="iskelet iskelet--cip" aria-hidden="true"></span>
+            <span class="iskelet iskelet--cip" aria-hidden="true"></span>
+            <span class="iskelet iskelet--cip" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="menu-gruplari" aria-busy="true" data-menu-liste>
+          <p class="ekran-okuyucu">Menü yükleniyor…</p>
+          <div class="menu-grubu" aria-hidden="true">
+            <div class="menu-grubu__baslik">
+              <span class="iskelet iskelet--daire"></span>
+              <span class="iskelet iskelet--baslik"></span>
+            </div>
+            <div class="izgara izgara--urun">
+              <div class="iskelet-kart"><span class="iskelet iskelet--gorsel"></span><div class="yigin yigin--sik"><span class="iskelet iskelet--baslik"></span><span class="iskelet iskelet--metin"></span><span class="iskelet iskelet--metin iskelet--kisa"></span></div></div>
+              <div class="iskelet-kart"><span class="iskelet iskelet--gorsel"></span><div class="yigin yigin--sik"><span class="iskelet iskelet--baslik"></span><span class="iskelet iskelet--metin"></span><span class="iskelet iskelet--metin iskelet--kisa"></span></div></div>
+              <div class="iskelet-kart"><span class="iskelet iskelet--gorsel"></span><div class="yigin yigin--sik"><span class="iskelet iskelet--baslik"></span><span class="iskelet iskelet--metin"></span><span class="iskelet iskelet--metin iskelet--kisa"></span></div></div>
+              <div class="iskelet-kart"><span class="iskelet iskelet--gorsel"></span><div class="yigin yigin--sik"><span class="iskelet iskelet--baslik"></span><span class="iskelet iskelet--metin"></span><span class="iskelet iskelet--metin iskelet--kisa"></span></div></div>
+              <div class="iskelet-kart"><span class="iskelet iskelet--gorsel"></span><div class="yigin yigin--sik"><span class="iskelet iskelet--baslik"></span><span class="iskelet iskelet--metin"></span><span class="iskelet iskelet--metin iskelet--kisa"></span></div></div>
+              <div class="iskelet-kart"><span class="iskelet iskelet--gorsel"></span><div class="yigin yigin--sik"><span class="iskelet iskelet--baslik"></span><span class="iskelet iskelet--metin"></span><span class="iskelet iskelet--metin iskelet--kisa"></span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bos-durum" data-menu-bos hidden>
+          <img class="bos-durum__gorsel" src="/img/bos-fincan.svg" alt="" width="120" height="120">
+          <h3 class="bos-durum__baslik">Aradığınızı bulamadık</h3>
+          <p class="bos-durum__metin">Farklı bir kelime deneyin ya da filtreleri temizleyip tüm menüye göz atın.</p>
+          <button class="dugme dugme--ikincil" type="button" data-menu-temizle>Filtreleri temizle</button>
+        </div>
+
+        <div class="bos-durum bos-durum--hata" role="alert" data-menu-hata hidden>
+          <img class="bos-durum__gorsel" src="/img/bos-fincan.svg" alt="" width="120" height="120">
+          <h3 class="bos-durum__baslik">Menü şu anda yüklenemedi</h3>
+          <p class="bos-durum__metin" data-menu-hata-metni>Bağlantınızı kontrol edip tekrar deneyin.</p>
+          <button class="dugme dugme--birincil" type="button" data-menu-yeniden>
+            <svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/></svg>
+            <span>Yeniden dene</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <div class="alt-bilgi__izgara">
+        <div class="alt-bilgi__marka">
+          <a class="logo" href="/" aria-label="Köşe Kahve Atölyesi, ana sayfa">
+            <svg class="logo__isaret" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+              <rect class="logo__zemin" x="1" y="1" width="38" height="38" rx="11" fill="#2b1d14"/>
+              <path d="M8.5 20V12.5a4 4 0 0 1 4-4H20" fill="none" stroke="#e0a477" stroke-width="2.6" stroke-linecap="round"/>
+              <g transform="rotate(-32 24 24)">
+                <ellipse cx="24" cy="24" rx="7.6" ry="10.2" fill="#b5652b"/>
+                <path d="M24 14.2c-3.2 3.4-3.2 6.4 0 9.8s3.2 6.4 0 9.8" fill="none" stroke="#2b1d14" stroke-width="2.1" stroke-linecap="round"/>
+              </g>
+            </svg>
+            <span class="logo__metin" aria-hidden="true">
+              <span class="logo__ad">Köşe Kahve</span>
+              <span class="logo__alt">Atölyesi</span>
+            </span>
+          </a>
+          <p>Moda'da haftalık kavrulan çekirdekler ve el yapımı tatlılarla küçük bir mahalle kahvecisi.</p>
+          <ul class="sosyal" aria-label="Sosyal medya (örnek bağlantılar)">
+            <li>
+              <a href="#" aria-label="Instagram">
+                <svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.3 6.7h.01"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="alt-bilgi__baslik">Adres</h2>
+          <address class="yigin yigin--sik">
+            <span class="bilgi-satiri">
+              <svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <span>Caferağa Mah. Köşe Sokak No: 7<br>Moda, Kadıköy / İstanbul</span>
+            </span>
+            <span class="bilgi-satiri">
+              <svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l2 5-2.3 1.4a11 11 0 0 0 5.4 5.4l1.4-2.3 5 2V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+              <span>0216 555 01 07</span>
+            </span>
+          </address>
+        </div>
+
+        <div>
+          <h2 class="alt-bilgi__baslik">Çalışma saatleri</h2>
+          <ul class="saat-listesi">
+            <li data-saat-grubu="hafta-ici"><span>Hafta içi</span><span>08:00 – 01:00</span></li>
+            <li data-saat-grubu="hafta-sonu"><span>Hafta sonu</span><span>09:00 – 01:00</span></li>
+          </ul>
+          <span class="acik-kapali" data-acik-kapali></span>
+        </div>
+
+        <nav aria-label="Alt menü">
+          <h2 class="alt-bilgi__baslik">Keşfet</h2>
+          <ul class="alt-bilgi__liste">
+            <li><a href="/menu.html">Menü</a></li>
+            <li><a href="/siparis.html">Online sipariş</a></li>
+            <li><a href="/masa.html">Masadan sipariş</a></li>
+            <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="alt-bilgi__alt">
+        <p>© <span data-yil>2026</span> Köşe Kahve Atölyesi</p>
+        <p class="alt-bilgi__not">Bu site bir ödev projesidir; kurgusal bir işletmedir.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

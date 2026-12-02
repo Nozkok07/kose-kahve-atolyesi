@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f0e6">
+  <title>Yönetim Paneli · Köşe Kahve Atölyesi</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400..700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+  <script type="module" src="/js/ortak.js"></script>
+  <script type="module" src="/js/admin.js"></script>
+</head>
+<body class="admin">
+  <a class="atla-baglanti" href="#ana-icerik">İçeriğe geç</a>
+
+  <!-- Oturum kontrolü sürerken -->
+  <div id="yukleniyor" class="admin-yukleniyor" role="status">
+    <span class="yukleyici yukleyici--buyuk" aria-hidden="true"></span>
+    <span>Yönetim paneli açılıyor…</span>
+  </div>
+
+  <!-- Giriş -->
+  <main id="giris-gorunumu" class="giris" hidden>
+    <div class="kart giris__kart">
+      <div class="kart__govde yigin yigin--genis">
+        <div class="logo giris__logo">
+          <svg class="logo__isaret" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="#2b1d14"/>
+            <path d="M8.5 20V12.5a4 4 0 0 1 4-4H20" fill="none" stroke="#e0a477" stroke-width="2.6" stroke-linecap="round"/>
+            <g transform="rotate(-32 24 24)">
+              <ellipse cx="24" cy="24" rx="7.6" ry="10.2" fill="#b5652b"/>
+              <path d="M24 14.2c-3.2 3.4-3.2 6.4 0 9.8s3.2 6.4 0 9.8" fill="none" stroke="#2b1d14" stroke-width="2.1" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <span class="logo__metin"><span class="logo__ad">Köşe Kahve</span><span class="logo__alt">Yönetim Paneli</span></span>
+        </div>
+        <div>
+          <h1 class="giris__baslik">Yönetici girişi</h1>
+          <p class="metin-ikincil">Siparişleri ve hesapları yönetmek için şifrenizi girin.</p>
+        </div>
+        <div id="giris-uyari" class="uyari-kutusu uyari-kutusu--uyari" role="alert" hidden>
+          <div><p id="giris-uyari-metin"></p></div>
+        </div>
+        <form id="giris-formu" class="yigin" novalidate>
+          <div class="alan">
+            <label class="alan__etiket" for="sifre">Şifre</label>
+            <input class="girdi" id="sifre" name="sifre" type="password" autocomplete="current-password" required>
+            <p class="alan__hata" id="sifre-hata" hidden></p>
+          </div>
+          <button class="dugme dugme--birincil dugme--buyuk dugme--tam" id="giris-dugmesi" type="submit">Giriş yap</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Panel -->
+  <div id="panel-gorunumu" hidden>
+    <header class="ust-bilgi admin-ust">
+      <div class="kapsayici admin-ust__ic">
+        <div class="logo">
+          <svg class="logo__isaret" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="#2b1d14"/>
+            <path d="M8.5 20V12.5a4 4 0 0 1 4-4H20" fill="none" stroke="#e0a477" stroke-width="2.6" stroke-linecap="round"/>
+            <g transform="rotate(-32 24 24)">
+              <ellipse cx="24" cy="24" rx="7.6" ry="10.2" fill="#b5652b"/>
+              <path d="M24 14.2c-3.2 3.4-3.2 6.4 0 9.8s3.2 6.4 0 9.8" fill="none" stroke="#2b1d14" stroke-width="2.1" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <span class="logo__metin"><span class="logo__ad">Köşe Kahve</span><span class="logo__alt">Yönetim Paneli</span></span>
+        </div>
+
+        <div class="admin-ust__araclar">
+          <div class="tarih-secici">
+            <label class="ekran-okuyucu" for="tarih-girdisi">Tarih</label>
+            <input class="girdi" type="date" id="tarih-girdisi">
+            <button class="dugme dugme--hayalet dugme--kucuk" type="button" id="bugun-dugmesi" hidden>Bugüne dön</button>
+          </div>
+
+          <div class="yenileme" id="yenileme-durumu" data-durum="canli">
+            <span class="yenileme__nokta" aria-hidden="true"></span>
+            <span class="yenileme__metin" id="yenileme-metni">Canlı</span>
+            <button class="simge-dugme" type="button" id="yenile-dugmesi" aria-label="Şimdi yenile" title="Şimdi yenile">
+              <svg class="simge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
+            </button>
+          </div>
+
+          <button class="dugme dugme--ikincil dugme--kucuk" type="button" id="ses-dugmesi" aria-pressed="false">
+            <svg class="simge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z"/><path class="ses-dalga" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
+            <span id="ses-metni">Sesli uyarı: kapalı</span>
+          </button>
+
+          <button class="dugme dugme--hayalet dugme--kucuk" type="button" id="cikis-dugmesi">Çıkış</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="ana-icerik" class="kapsayici admin-ana">
+      <div class="sekmeler" role="tablist" aria-label="Yönetim bölümleri" id="sekme-listesi">
+        <button class="sekme" role="tab" id="sekme-siparisler" aria-controls="p-siparisler" aria-selected="true" data-sekme="siparisler">Siparişler <span class="sekme__sayi" id="sayi-siparisler">0</span></button>
+        <button class="sekme" role="tab" id="sekme-hesaplar" aria-controls="p-hesaplar" aria-selected="false" tabindex="-1" data-sekme="hesaplar">Hesaplar <span class="sekme__sayi" id="sayi-hesaplar">0</span></button>
+        <button class="sekme" role="tab" id="sekme-ozet" aria-controls="p-ozet" aria-selected="false" tabindex="-1" data-sekme="ozet">Günün özeti</button>
+        <button class="sekme" role="tab" id="sekme-masalar" aria-controls="p-masalar" aria-selected="false" tabindex="-1" data-sekme="masalar">Masa bağlantıları</button>
+      </div>
+
+      <div id="hata-seridi" class="uyari-kutusu uyari-kutusu--hata" role="alert" hidden>
+        <div><p id="hata-seridi-metin"></p></div>
+      </div>
+
+      <!-- 1. Siparişler -->
+      <section class="sekme-paneli" role="tabpanel" id="p-siparisler" aria-labelledby="sekme-siparisler">
+        <div class="cipler yalniz-dar" role="group" aria-label="Duruma göre filtrele" id="siparis-cipleri">
+          <button class="cip" type="button" data-filtre="hepsi" aria-pressed="true">Tümü <span class="cip__sayi" data-sayi="hepsi">0</span></button>
+          <button class="cip" type="button" data-filtre="alindi" aria-pressed="false">Alındı <span class="cip__sayi" data-sayi="alindi">0</span></button>
+          <button class="cip" type="button" data-filtre="hazirlaniyor" aria-pressed="false">Hazırlanıyor <span class="cip__sayi" data-sayi="hazirlaniyor">0</span></button>
+          <button class="cip" type="button" data-filtre="hazir" aria-pressed="false">Hazır <span class="cip__sayi" data-sayi="hazir">0</span></button>
+          <button class="cip" type="button" data-filtre="teslim-edildi" aria-pressed="false">Teslim edildi <span class="cip__sayi" data-sayi="teslim-edildi">0</span></button>
+          <button class="cip" type="button" data-filtre="iptal" aria-pressed="false">İptal <span class="cip__sayi" data-sayi="iptal">0</span></button>
+        </div>
+
+        <div id="siparis-alani" class="siparis-alani" data-filtre="hepsi" aria-busy="true">
+          <div class="siparis-sutunlar">
+            <section class="sutun" data-durum="alindi" aria-labelledby="sutun-baslik-alindi">
+              <h2 class="sutun__baslik" id="sutun-baslik-alindi"><span class="rozet rozet--nokta rozet--alindi">Alındı</span><span class="sutun__sayi" data-sutun-sayi="alindi">0</span></h2>
+              <div class="sutun__liste" data-liste="alindi"></div>
+            </section>
+            <section class="sutun" data-durum="hazirlaniyor" aria-labelledby="sutun-baslik-hazirlaniyor">
+              <h2 class="sutun__baslik" id="sutun-baslik-hazirlaniyor"><span class="rozet rozet--nokta rozet--hazirlaniyor">Hazırlanıyor</span><span class="sutun__sayi" data-sutun-sayi="hazirlaniyor">0</span></h2>
+              <div class="sutun__liste" data-liste="hazirlaniyor"></div>
+            </section>
+            <section class="sutun" data-durum="hazir" aria-labelledby="sutun-baslik-hazir">
+              <h2 class="sutun__baslik" id="sutun-baslik-hazir"><span class="rozet rozet--nokta rozet--hazir">Hazır</span><span class="sutun__sayi" data-sutun-sayi="hazir">0</span></h2>
+              <div class="sutun__liste" data-liste="hazir"></div>
+            </section>
+            <section class="sutun" data-durum="teslim-edildi" aria-labelledby="sutun-baslik-teslim">
+              <h2 class="sutun__baslik" id="sutun-baslik-teslim"><span class="rozet rozet--nokta rozet--teslim-edildi">Teslim edildi</span><span class="sutun__sayi" data-sutun-sayi="teslim-edildi">0</span></h2>
+              <div class="sutun__liste" data-liste="teslim-edildi"></div>
+            </section>
+          </div>
+          <details class="iptal-bolumu sutun" data-durum="iptal" id="iptal-bolumu">
+            <summary><span class="rozet rozet--nokta rozet--iptal">İptal edilenler</span><span class="sutun__sayi" data-sutun-sayi="iptal">0</span></summary>
+            <div class="sutun__liste sutun__liste--yatay" data-liste="iptal"></div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 2. Hesaplar -->
+      <section class="sekme-paneli" role="tabpanel" id="p-hesaplar" aria-labelledby="sekme-hesaplar" hidden>
+        <div class="kpi-seridi" id="hesap-ozeti" aria-live="polite"></div>
+        <div class="cipler" role="group" aria-label="Hesap durumu" id="hesap-cipleri">
+          <button class="cip" type="button" data-hfiltre="acik" aria-pressed="true">Açık <span class="cip__sayi" data-hsayi="acik">0</span></button>
+          <button class="cip" type="button" data-hfiltre="odendi" aria-pressed="false">Ödenmiş <span class="cip__sayi" data-hsayi="odendi">0</span></button>
+          <button class="cip" type="button" data-hfiltre="hepsi" aria-pressed="false">Tümü <span class="cip__sayi" data-hsayi="hepsi">0</span></button>
+        </div>
+        <div id="hesap-listesi" class="hesap-listesi"></div>
+      </section>
+
+      <!-- 3. Günün özeti -->
+      <section class="sekme-paneli" role="tabpanel" id="p-ozet" aria-labelledby="sekme-ozet" hidden>
+        <div id="ozet-icerik" aria-live="polite"></div>
+      </section>
+
+      <!-- 4. Masa bağlantıları -->
+      <section class="sekme-paneli" role="tabpanel" id="p-masalar" aria-labelledby="sekme-masalar" hidden>
+        <div class="satir satir--arali masa-araclar">
+          <p class="metin-ikincil">Her masanın sipariş sayfasına hızlı bağlantı. Müşteriler masa numarasını siteden seçer; buradan belirli bir masanın sayfasını açabilir ya da bağlantıyı kopyalayabilirsiniz.</p>
+          <button class="dugme dugme--birincil" type="button" id="yazdir-dugmesi">Masa kartlarını yazdır</button>
+        </div>
+        <div id="masa-kartlari" class="masa-kartlari"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Hesap ayrıntısı -->
+  <dialog class="diyalog diyalog--genis" id="hesap-diyalog" aria-labelledby="hesap-diyalog-baslik">
+    <div class="diyalog__ic">
+      <div class="diyalog__ust">
+        <h2 class="diyalog__baslik" id="hesap-diyalog-baslik">Hesap</h2>
+        <button class="simge-dugme" data-diyalog-kapat type="button" aria-label="Kapat">
+          <svg class="simge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="diyalog__govde yigin yigin--genis">
+        <div id="hesap-detay" class="yigin"></div>
+        <form id="odeme-formu" class="odeme-formu yigin" hidden>
+          <fieldset class="secenek-grubu">
+            <legend class="alan__etiket">Ödeme yöntemi</legend>
+            <div class="odeme-secenekleri">
+              <label class="secenek-kart"><input type="radio" name="yontem" value="nakit" checked><span><span class="secenek-kart__baslik">Nakit</span><span class="secenek-kart__aciklama">Kasada nakit alındı</span></span></label>
+              <label class="secenek-kart"><input type="radio" name="yontem" value="kart-kasada"><span><span class="secenek-kart__baslik">Kart (kasada)</span><span class="secenek-kart__aciklama">Kasadaki POS ile çekildi</span></span></label>
+            </div>
+          </fieldset>
+          <div id="odeme-hata" class="uyari-kutusu uyari-kutusu--hata" role="alert" hidden><div><p></p></div></div>
+          <div class="satir satir--sona">
+            <button class="dugme dugme--hayalet" type="button" id="odeme-vazgec">Vazgeç</button>
+            <button class="dugme dugme--basari" type="submit" id="odeme-onayla">Ödemeyi onayla</button>
+          </div>
+        </form>
+      </div>
+      <div class="diyalog__alt" id="hesap-alt">
+        <button class="dugme dugme--ikincil" data-diyalog-kapat type="button">Kapat</button>
+        <button class="dugme dugme--birincil" type="button" id="odeme-ac">Kasada ödeme al</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Onay -->
+  <dialog class="diyalog" id="onay-diyalog" aria-labelledby="onay-baslik" data-disari-kapatmaz>
+    <div class="diyalog__ic">
+      <div class="diyalog__ust"><h2 class="diyalog__baslik" id="onay-baslik">Emin misiniz?</h2></div>
+      <div class="diyalog__govde yigin">
+        <p id="onay-metin"></p>
+        <div id="onay-hata" class="uyari-kutusu uyari-kutusu--hata" role="alert" hidden><div><p></p></div></div>
+      </div>
+      <div class="diyalog__alt">
+        <button class="dugme dugme--ikincil" type="button" id="onay-vazgec">Vazgeç</button>
+        <button class="dugme dugme--tehlike" type="button" id="onay-tamam">Onayla</button>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript><p class="metin-ortala" style="padding:2rem">Yönetim paneli için JavaScript gerekir.</p></noscript>
+</body>
+</html>

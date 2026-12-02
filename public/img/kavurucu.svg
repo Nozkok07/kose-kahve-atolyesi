@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300">
+  <title>Küçük tamburlu kahve kavurma makinesi ve soğutma tepsisi</title>
+  <defs>
+    <g id="cekirdek">
+      <ellipse rx="6" ry="8" fill="#7a4425" stroke="#2b1d14" stroke-width="2.2"/>
+      <path d="M0-7.2c-2.6 2.5-2.6 4.7 0 7.2s2.6 4.7 0 7.2" fill="none" stroke="#2b1d14" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="186" cy="284" rx="160" ry="10" fill="#2b1d14" opacity=".08"/>
+
+    <!-- duman -->
+    <g fill="none" stroke="#b5652b" stroke-width="3" opacity=".55">
+      <path d="M300 40c10-6 3-14 13-20s3-14 13-18"/>
+      <path d="M314 52c8-5 3-11 11-16"/>
+    </g>
+
+    <!-- baca -->
+    <path d="M236 128V56h52" fill="none" stroke="#2b1d14" stroke-width="22"/>
+    <path d="M236 128V56h52" fill="none" stroke="#6b5444" stroke-width="15"/>
+    <rect x="286" y="43" width="12" height="26" rx="3" fill="#6b5444" stroke="#2b1d14" stroke-width="3"/>
+
+    <!-- huni -->
+    <path d="M146 72h64l-18 40h-28Z" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+    <ellipse cx="178" cy="74" rx="29" ry="5" fill="#7a4425"/>
+    <path d="M146 72h64" stroke="#2b1d14" stroke-width="3"/>
+    <rect x="166" y="110" width="24" height="16" rx="3" fill="#8a4b22" stroke="#2b1d14" stroke-width="3"/>
+
+    <!-- ayaklar -->
+    <rect x="112" y="238" width="14" height="38" rx="3" fill="#6b5444" stroke="#2b1d14" stroke-width="3"/>
+    <rect x="238" y="238" width="14" height="38" rx="3" fill="#6b5444" stroke="#2b1d14" stroke-width="3"/>
+
+    <!-- gövde -->
+    <rect x="96" y="124" width="172" height="120" rx="16" fill="#b5652b" stroke="#2b1d14" stroke-width="3"/>
+    <path d="M98 146h168" stroke="#8a4b22" stroke-width="3"/>
+    <path d="M108 136h40" stroke="#d98a52" stroke-width="3"/>
+
+    <!-- kontrol paneli -->
+    <rect x="226" y="156" width="30" height="62" rx="6" fill="#f3e2cf" stroke="#2b1d14" stroke-width="2.6"/>
+    <circle cx="241" cy="173" r="7" fill="#fffaf2" stroke="#2b1d14" stroke-width="2.2"/>
+    <path d="M241 173l3-4" stroke="#a63d2f" stroke-width="2"/>
+    <circle cx="234" cy="196" r="3.2" fill="#4f6b4a"/>
+    <circle cx="248" cy="196" r="3.2" fill="#a63d2f"/>
+    <path d="M233 208h16" stroke="#6b5444" stroke-width="2.4"/>
+
+    <!-- tambur kapağı -->
+    <circle cx="166" cy="190" r="37" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+    <circle cx="166" cy="190" r="26" fill="#7a4425" stroke="#2b1d14" stroke-width="3"/>
+    <g fill="#a0582a">
+      <ellipse cx="158" cy="196" rx="3" ry="4" transform="rotate(30 158 196)"/>
+      <ellipse cx="172" cy="200" rx="3" ry="4" transform="rotate(-20 172 200)"/>
+      <ellipse cx="166" cy="186" rx="3" ry="4" transform="rotate(60 166 186)"/>
+      <ellipse cx="178" cy="188" rx="3" ry="4"/>
+      <ellipse cx="154" cy="184" rx="3" ry="4" transform="rotate(-40 154 184)"/>
+    </g>
+    <path d="M150 176c3-4 8-6 12-7" fill="none" stroke="#fffaf2" stroke-width="3" opacity=".7"/>
+    <path d="M203 190h16" stroke="#2b1d14" stroke-width="6"/>
+    <circle cx="221" cy="190" r="5" fill="#2b1d14"/>
+
+    <!-- boşaltma oluğu -->
+    <path d="M140 220 106 240" stroke="#2b1d14" stroke-width="15"/>
+    <path d="M140 220 106 240" stroke="#6b5444" stroke-width="9"/>
+
+    <!-- soğutma tepsisi -->
+    <path d="M40 262v16M140 262v16" stroke="#2b1d14" stroke-width="3"/>
+    <path d="M24 242v16c0 7.7 29.5 14 66 14s66-6.3 66-14v-16" fill="#c98f5e" stroke="#2b1d14" stroke-width="3"/>
+    <ellipse cx="90" cy="242" rx="66" ry="14" fill="#8a4b22" stroke="#2b1d14" stroke-width="3"/>
+    <g fill="#a0582a">
+      <ellipse cx="60" cy="240" rx="3" ry="4" transform="rotate(50 60 240)"/>
+      <ellipse cx="74" cy="246" rx="3" ry="4" transform="rotate(-30 74 246)"/>
+      <ellipse cx="104" cy="236" rx="3" ry="4" transform="rotate(20 104 236)"/>
+      <ellipse cx="120" cy="245" rx="3" ry="4" transform="rotate(-60 120 245)"/>
+      <ellipse cx="44" cy="245" rx="3" ry="4"/>
+      <ellipse cx="136" cy="240" rx="3" ry="4" transform="rotate(40 136 240)"/>
+    </g>
+    <path d="M62 238l56 8" stroke="#2b1d14" stroke-width="3"/>
+    <circle cx="90" cy="242" r="4" fill="#2b1d14"/>
+
+    <!-- yere düşen çekirdekler -->
+    <use href="#cekirdek" transform="translate(196 282) rotate(70)"/>
+    <use href="#cekirdek" transform="translate(212 278) rotate(20)"/>
+    <use href="#cekirdek" transform="translate(304 282) rotate(-40)"/>
+  </g>
+</svg>

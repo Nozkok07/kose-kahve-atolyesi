@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <title>Boş fincan</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- kesik buhar: burada bir şey yok -->
+    <g stroke="#c9a27e" stroke-width="3" stroke-dasharray="1 7">
+      <path d="M47 38c-5-5 5-9 0-15s4-8 0-11"/>
+      <path d="M59 35c-5-5 5-9 0-15s4-8 0-11"/>
+      <path d="M71 38c-5-5 5-9 0-15"/>
+    </g>
+    <!-- tabak -->
+    <ellipse cx="58" cy="95" rx="44" ry="9" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+    <ellipse cx="58" cy="94" rx="26" ry="4.5" stroke="#e3cdb2" stroke-width="2"/>
+    <!-- kulp -->
+    <path d="M85 57c11-2 15 15 1 17" stroke="#2b1d14" stroke-width="3.2"/>
+    <!-- gövde -->
+    <path d="M30 50h56v13c0 16-12.5 28-28 28S30 79 30 63Z" fill="#fffaf2"/>
+    <path d="M30.5 56.5h55" stroke="#b5652b" stroke-width="6" stroke-linecap="butt"/>
+    <path d="M30 50h56v13c0 16-12.5 28-28 28S30 79 30 63Z" stroke="#2b1d14" stroke-width="3"/>
+    <!-- boş iç -->
+    <ellipse cx="58" cy="50" rx="28" ry="6.5" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+    <ellipse cx="58" cy="50.8" rx="23" ry="4.2" fill="#efe3d2"/>
+    <path d="M47 52.4c5 1.6 16 1.6 22 0" stroke="#c9a27e" stroke-width="1.8"/>
+  </g>
+</svg>

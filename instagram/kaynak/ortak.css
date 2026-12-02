@@ -1,0 +1,28 @@
+/* Köşe Kahve Atölyesi · Instagram gönderi tasarımları (1080x1350) */
+:root{--krem:#f6f0e6;--yuzey:#fffaf2;--espresso:#2b1d14;--ikincil:#6b5444;--bakir:#b5652b;--bakir-acik:#e0a477;--adacayi:#4f6b4a;--kum:#e6d5bb}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--espresso);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.02em}
+.post{position:relative;width:1080px;height:1350px;padding:84px 96px 0;display:flex;flex-direction:column;background:var(--krem);color:var(--espresso)}
+.post.koyu{background:var(--espresso);color:var(--krem)}
+.ust{display:flex;align-items:center;justify-content:space-between;margin-bottom:40px}
+.eyebrow{font-size:28px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--bakir)}
+.koyu .eyebrow{color:var(--bakir-acik)}
+.no{font-family:'Fraunces',serif;font-size:28px;color:var(--ikincil)}
+.koyu .no{color:var(--bakir-acik)}
+h1{font-size:96px;line-height:1.02}
+h1 em{font-style:normal;color:var(--bakir);font-weight:600}
+.koyu h1 em{color:var(--bakir-acik)}
+.lead{font-size:36px;line-height:1.4;color:var(--ikincil)}
+.koyu .lead{color:#e6d5bb}
+.panel{background:var(--yuzey);border:4px solid var(--espresso);border-radius:48px;display:flex;align-items:center;justify-content:center;box-shadow:12px 12px 0 var(--bakir)}
+.fiyat{display:inline-block;font-family:'Fraunces',serif;font-weight:600;font-size:64px;line-height:1;background:var(--bakir);color:#fffaf2;border-radius:999px;padding:18px 40px}
+.alt{margin-top:auto;height:150px;display:flex;align-items:center;justify-content:space-between;border-top:3px solid rgba(43,29,20,.2);font-size:26px;font-weight:600}
+.koyu .alt{border-top-color:rgba(246,240,230,.25)}
+.alt .marka{display:flex;align-items:center;gap:18px}
+.alt svg{width:58px;height:58px}
+.alt .not{font-size:23px;font-weight:500;color:var(--ikincil);text-align:right;line-height:1.3}
+.koyu .alt .not{color:#d9c3a5}
+h1,h2,h3,blockquote,.serif,.fiyat,.f{font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0,"dlig" 0,"calt" 0}
+h1,h2,h3,blockquote,.serif,.fiyat,.f,.no{font-variation-settings:"WONK" 0}

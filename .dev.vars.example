@@ -1,0 +1,4 @@
+# Yerel geliştirme için örnek ortam değişkenleri.
+# Bu dosyayı .dev.vars olarak kopyalayın ve şifreyi değiştirin. .dev.vars git'e girmez.
+# Canlı ortamda: Cloudflare Pages > Settings > Variables and Secrets (veya `wrangler pages secret put ADMIN_PASSWORD`).
+ADMIN_PASSWORD=kahve123

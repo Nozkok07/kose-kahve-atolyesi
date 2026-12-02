@@ -1,0 +1,11 @@
+name = "kose-kahve-atolyesi"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-20"
+
+# Siparişler ve hesaplar bu KV ad alanında tutulur (anahtar biçimi: gun:YYYY-MM-DD).
+# Yerelde (`npm run dev`) wrangler KV'yi .wrangler/state altında simüle eder; aşağıdaki id kullanılmaz.
+# Dağıtımdan önce: `npx wrangler kv namespace create KAFE_KV` çalıştırıp çıkan gerçek id'yi buraya yazın
+# (veya Pages panelinde Settings > Bindings üzerinden KAFE_KV bağlamasını ekleyin).
+[[kv_namespaces]]
+binding = "KAFE_KV"
+id = "00000000000000000000000000000000"

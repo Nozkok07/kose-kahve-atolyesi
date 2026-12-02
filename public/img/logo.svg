@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-labelledby="logo-baslik">
+  <title id="logo-baslik">Köşe Kahve Atölyesi</title>
+  <g transform="translate(4 8) scale(1.2)">
+    <rect x="1" y="1" width="38" height="38" rx="11" fill="#2b1d14"/>
+    <path d="M8.5 20V12.5a4 4 0 0 1 4-4H20" fill="none" stroke="#e0a477" stroke-width="2.6" stroke-linecap="round"/>
+    <g transform="rotate(-32 24 24)">
+      <ellipse cx="24" cy="24" rx="7.6" ry="10.2" fill="#b5652b"/>
+      <path d="M24 14.2c-3.2 3.4-3.2 6.4 0 9.8s3.2 6.4 0 9.8" fill="none" stroke="#2b1d14" stroke-width="2.1" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="66" y="34" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="26" font-weight="600" fill="#2b1d14" letter-spacing="-0.4">Köşe Kahve</text>
+  <text x="67" y="52" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#9a5324" letter-spacing="4.4">ATÖLYESİ</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <title>İnce belli çay bardağı</title>
+  <defs>
+    <clipPath id="cay-ici">
+      <path d="M42 28c0 15 8 21 8 32 0 10-8 16-6 28 .6 4 3.4 6 7.5 6h17c4.1 0 6.9-2 7.5-6 2-12-6-18-6-28 0-11 8-17 8-32Z"/>
+    </clipPath>
+    <linearGradient id="cay-renk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8683a"/>
+      <stop offset="1" stop-color="#8e2f22"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- buhar -->
+    <g stroke="#b5652b" stroke-width="2.8" opacity=".7">
+      <path d="M54 20c-4-4 4-7 0-12"/>
+      <path d="M66 20c-4-4 4-7 0-12"/>
+    </g>
+    <!-- tabak -->
+    <ellipse cx="60" cy="98" rx="40" ry="8" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+    <ellipse cx="60" cy="97" rx="29" ry="5" stroke="#b5652b" stroke-width="2"/>
+    <!-- şeker -->
+    <rect x="17" y="84" width="11" height="11" rx="2" transform="rotate(-10 22.5 89.5)" fill="#fffaf2" stroke="#2b1d14" stroke-width="2.4"/>
+    <!-- kaşık -->
+    <path d="M80 96 101 87" stroke="#2b1d14" stroke-width="3"/>
+    <ellipse cx="104.5" cy="85.5" rx="5" ry="3" transform="rotate(-24 104.5 85.5)" fill="#e3cdb2" stroke="#2b1d14" stroke-width="2.4"/>
+    <!-- bardak -->
+    <path d="M42 28c0 15 8 21 8 32 0 10-8 16-6 28 .6 4 3.4 6 7.5 6h17c4.1 0 6.9-2 7.5-6 2-12-6-18-6-28 0-11 8-17 8-32Z" fill="#fffaf2"/>
+    <g clip-path="url(#cay-ici)">
+      <rect x="30" y="38" width="60" height="70" fill="url(#cay-renk)"/>
+      <ellipse cx="60" cy="38" rx="20" ry="3" fill="#d98252"/>
+      <path d="M47 42c1.5 7 6 12 6 19" stroke="#fffaf2" stroke-width="3" opacity=".55"/>
+      <path d="M48 76c-1 4-1 8 0 12" stroke="#fffaf2" stroke-width="3" opacity=".45"/>
+    </g>
+    <path d="M42 28c0 15 8 21 8 32 0 10-8 16-6 28 .6 4 3.4 6 7.5 6h17c4.1 0 6.9-2 7.5-6 2-12-6-18-6-28 0-11 8-17 8-32Z" stroke="#2b1d14" stroke-width="3"/>
+    <ellipse cx="60" cy="28" rx="18" ry="3.2" fill="#fffaf2" stroke="#2b1d14" stroke-width="2.6"/>
+  </g>
+</svg>

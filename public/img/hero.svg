@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440">
+  <title>Atölye tezgâhında bir fincan kahve, kahve çekirdeği torbası ve saksıda bitki</title>
+  <defs>
+    <g id="cekirdek">
+      <ellipse rx="7" ry="9.5" fill="#7a4425" stroke="#2b1d14" stroke-width="2.4"/>
+      <path d="M0-8.6c-3 3-3 5.6 0 8.6s3 5.6 0 8.6" fill="none" stroke="#2b1d14" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <path id="pirilti" d="M0-12C1.2-4 4-1.2 12 0 4 1.2 1.2 4 0 12-1.2 4-4 1.2-12 0-4-1.2-1.2-4 0-12Z"/>
+  </defs>
+
+  <!-- kemer pencere -->
+  <path d="M92 392V212C92 122 166 50 260 50s168 72 168 162v180Z" fill="#efd9c1"/>
+  <path d="M110 392V214c0-80 66-146 150-146s150 66 150 146v178" fill="none" stroke="#dcb58e" stroke-width="2.6" stroke-dasharray="1 9" stroke-linecap="round"/>
+
+  <!-- martılar -->
+  <g fill="none" stroke="#c39b75" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M318 112q7-7 14 0q7-7 14 0"/>
+    <path d="M352 132q5-5 10 0q5-5 10 0"/>
+  </g>
+
+  <!-- pırıltılar -->
+  <use href="#pirilti" transform="translate(452 168)" fill="#b5652b"/>
+  <use href="#pirilti" transform="translate(70 246) scale(.7)" fill="#d9a273"/>
+  <use href="#pirilti" transform="translate(410 70) scale(.5)" fill="#d9a273"/>
+
+  <!-- sarkıt lamba -->
+  <circle cx="200" cy="146" r="48" fill="#f8e6cc" opacity=".75"/>
+  <path d="M200 0v104" stroke="#2b1d14" stroke-width="2.6"/>
+  <circle cx="200" cy="146" r="8" fill="#f8dcae" stroke="#2b1d14" stroke-width="2.6"/>
+  <path d="M170 138c0-19 13-32 30-32s30 13 30 32Z" fill="#b5652b" stroke="#2b1d14" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M188 112c-6 4-9 10-10 18" fill="none" stroke="#d98a52" stroke-width="2.6" stroke-linecap="round"/>
+  <rect x="194" y="100" width="12" height="8" rx="2" fill="#2b1d14"/>
+
+  <!-- masa -->
+  <g stroke="#2b1d14" stroke-width="3" stroke-linecap="round">
+    <path d="M84 398l-6 38M436 398l6 38" fill="none"/>
+  </g>
+  <rect x="36" y="384" width="448" height="16" rx="8" fill="#c98f5e" stroke="#2b1d14" stroke-width="3"/>
+  <path d="M54 392.5h412" stroke="#b27a4c" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- çekirdek torbası -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M114 240h88l8 144H106Z" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+    <path d="M122 252l-5 122" fill="none" stroke="#eadac4" stroke-width="2.6"/>
+    <path d="M120 214h76l6 26h-88Z" fill="#ead4b8" stroke="#2b1d14" stroke-width="3"/>
+    <path d="M134 218l-2 16M152 216v18M170 216v18M187 218l2 16" fill="none" stroke="#d6b892" stroke-width="2"/>
+    <rect x="108" y="232" width="100" height="11" rx="5.5" fill="#b5652b" stroke="#2b1d14" stroke-width="3"/>
+    <rect x="127" y="274" width="64" height="82" rx="10" fill="#f3e2cf" stroke="#2b1d14" stroke-width="2.6"/>
+    <use href="#cekirdek" transform="translate(159 300) rotate(-30) scale(1.15)"/>
+    <path d="M142 327h34M148 338h22" fill="none" stroke="#6b5444" stroke-width="3"/>
+  </g>
+
+  <!-- buhar -->
+  <g fill="none" stroke="#b5652b" stroke-width="3.5" stroke-linecap="round" opacity=".6">
+    <path d="M296 272c-9-10 9-17 0-28s9-17 0-28"/>
+    <path d="M318 262c-9-10 9-17 0-28s9-17 0-28s9-15 0-24"/>
+    <path d="M340 272c-9-10 9-17 0-28s9-17 0-28"/>
+  </g>
+
+  <!-- fincan tabağı -->
+  <ellipse cx="318" cy="373" rx="80" ry="12" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+  <ellipse cx="318" cy="371" rx="52" ry="6.5" fill="none" stroke="#e3cdb2" stroke-width="2"/>
+
+  <!-- fincan kulpu -->
+  <path d="M378 302c28-4 33 36 3 39" fill="none" stroke="#2b1d14" stroke-width="11" stroke-linecap="round"/>
+  <path d="M378 302c28-4 33 36 3 39" fill="none" stroke="#fffaf2" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- fincan -->
+  <path d="M256 290h124v22c0 32-26 52-62 52s-62-20-62-52Z" fill="#fffaf2"/>
+  <path d="M256.5 303h123" stroke="#b5652b" stroke-width="11"/>
+  <path d="M370 322c-5 16-17 28-34 34" fill="none" stroke="#eadac4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M256 290h124v22c0 32-26 52-62 52s-62-20-62-52Z" fill="none" stroke="#2b1d14" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- ağız, kahve ve latte sanatı -->
+  <ellipse cx="318" cy="290" rx="62" ry="12" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+  <ellipse cx="318" cy="291" rx="54" ry="8.5" fill="#8a4b22"/>
+  <ellipse cx="318" cy="291" rx="54" ry="8.5" fill="none" stroke="#b5652b" stroke-width="2.4" opacity=".7"/>
+  <path d="M318 297.5c-10-5.5-12-11-7-12.6 2.8-.9 5.6.4 7 2.5 1.4-2.1 4.2-3.4 7-2.5 5 1.6 3 7.1-7 12.6Z" fill="#efd3b0"/>
+  <path d="M302 289.5c3 2 6 3.4 8 4M334 289.5c-3 2-6 3.4-8 4" fill="none" stroke="#efd3b0" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- çekirdekler -->
+  <use href="#cekirdek" transform="translate(224 376) rotate(32)"/>
+  <use href="#cekirdek" transform="translate(88 376) rotate(-24)"/>
+  <use href="#cekirdek" transform="translate(68 379) rotate(64)"/>
+  <use href="#cekirdek" transform="translate(414 377) rotate(-28)"/>
+
+  <!-- saksı ve bitki -->
+  <g stroke="#2b1d14" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M458 330C450 306 432 294 414 292c6 18 22 32 44 38Z" fill="#4f6b4a"/>
+    <path d="M459 330c-6-28 0-52 16-70 8 26 2 50-16 70Z" fill="#6f8a69"/>
+    <path d="M460 331c12-18 30-26 50-24-6 18-24 28-50 24Z" fill="#4f6b4a"/>
+    <path d="M457 330c-14-14-18-34-12-54 14 14 18 34 12 54Z" fill="#7d9677"/>
+    <path d="M456 328c-10-14-24-26-38-33M461 328c4-22 8-40 13-62M462 329c14-10 28-17 44-20" fill="none" stroke="#b9c8b4" stroke-width="1.8"/>
+    <path d="M434 340h48l-6 44h-36Z" fill="#b5652b"/>
+    <rect x="430" y="328" width="56" height="13" rx="4" fill="#c98a55"/>
+    <path d="M446 352c0 8 1 16 3 24" fill="none" stroke="#d98a52" stroke-width="2.4"/>
+  </g>
+</svg>
