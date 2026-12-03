@@ -95,6 +95,15 @@ export const URUNLER = [
     stokta: true,
   },
   {
+    id: 'kirikkale-kahvesi',
+    ad: 'Kırıkkale Kahvesi',
+    aciklama: 'Kırıkkale\'ye selam olsun diye harmanladığımız, közde ağır ağır pişen, kakule ve damla sakızı dokunuşlu yoğun bir Türk kahvesi.',
+    fiyat: 28000,
+    kategori: 'sicak-kahve',
+    etiketler: ['yeni', 'vegan', 'glutensiz'],
+    stokta: true,
+  },
+  {
     id: 'kakuleli-bal-latte',
     ad: 'Kakuleli Bal Latte',
     aciklama: 'Çiçek balı ve taze dövülmüş kakuleyle tatlandırılmış, içinizi ısıtan imza latte.',
