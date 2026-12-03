@@ -144,7 +144,7 @@ Hikâyeler için bu görsellerden birini kapak yap ya da 1080×1920 hikâye olar
 - [ ] Gönderileri **01 → 09 sırasıyla** yükle (dosya adlarındaki numara sırası). Her birinde açıklama, hashtag ve alternatif metni (Gelişmiş ayarlar > Alternatif metin) kullan.
 - [ ] Önce 01'in açıklamasındaki "ödev projesi" notunun durduğundan emin ol.
 - [ ] Highlight kapaklarını ayarla.
-- [ ] Sitedeki Instagram simgesinin (`href="#"`) hesap adresine bağlanması istenirse bunu proje sahibine bildir (bu pakette sitede değişiklik yapılmadı).
+- [x] Sitedeki Instagram simgesi https://www.instagram.com/kosekahveatolyesi/ adresine bağlandı.
 
 ## Teknik not
 Tüm görselleri tek komutla yeniden üretmek için (Node ve Edge gerekir; önce `instagram/uret.mjs` fiyatları `functions/_lib/menu.js`'ten okuyup kaynak HTML'leri yazar, sonra Edge geçici profille PNG'leri çıkarır):
