@@ -8,4 +8,4 @@ compatibility_date = "2026-11-20"
 # (veya Pages panelinde Settings > Bindings üzerinden KAFE_KV bağlamasını ekleyin).
 [[kv_namespaces]]
 binding = "KAFE_KV"
-id = "00000000000000000000000000000000"
+id = "b9b549d62b054560b347367c62fc08cf"
