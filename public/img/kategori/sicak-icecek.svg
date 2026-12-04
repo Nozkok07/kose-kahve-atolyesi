@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <title>Kremalı sıcak çikolata kupası</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- buhar -->
+    <g stroke="#b5652b" stroke-width="3" opacity=".75">
+      <path d="M44 34c-5-5 5-9 0-14"/>
+      <path d="M58 31c-5-5 5-9 0-14"/>
+      <path d="M72 34c-5-5 5-9 0-14"/>
+    </g>
+    <!-- tabak -->
+    <ellipse cx="56" cy="102" rx="42" ry="8" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+    <ellipse cx="56" cy="101" rx="26" ry="4" stroke="#e3cdb2" stroke-width="2"/>
+    <!-- kulp -->
+    <path d="M88 60c14-3 17 16 1 20" stroke="#2b1d14" stroke-width="3.2"/>
+    <!-- gövde -->
+    <path d="M22 54h68v18c0 17-15 28-34 28S22 89 22 72Z" fill="#fffaf2"/>
+    <path d="M22.5 71.5h67" stroke="#b5652b" stroke-width="6" stroke-linecap="butt"/>
+    <path d="M22 54h68v18c0 17-15 28-34 28S22 89 22 72Z" stroke="#2b1d14" stroke-width="3"/>
+    <!-- ağız ve çikolata -->
+    <ellipse cx="56" cy="54" rx="34" ry="7.5" fill="#fffaf2" stroke="#2b1d14" stroke-width="3"/>
+    <ellipse cx="56" cy="54.6" rx="29" ry="5" fill="#6b3a1e"/>
+    <!-- krema -->
+    <path d="M36 54c-3-8 4-13 10-11 2-6 14-6 16 0 6-2 13 3 10 11-8 3.5-28 3.5-36 0Z" fill="#fffaf2" stroke="#2b1d14" stroke-width="2.6"/>
+    <!-- marshmallow -->
+    <rect x="49" y="35" width="11" height="9" rx="3" transform="rotate(-8 54.5 39.5)" fill="#fffaf2" stroke="#2b1d14" stroke-width="2.4"/>
+    <!-- çikolata parçacıkları -->
+    <g fill="#8a4b22" stroke="#2b1d14" stroke-width="1.6">
+      <rect x="38" y="46" width="4" height="3.5" rx="1" transform="rotate(20 40 47.7)"/>
+      <rect x="66" y="43" width="4" height="3.5" rx="1" transform="rotate(-15 68 44.7)"/>
+      <rect x="72" y="50" width="4" height="3.5" rx="1" transform="rotate(30 74 51.7)"/>
+    </g>
+    <!-- parlama -->
+    <path d="M29 72c0 6 3 11 8 14" stroke="#fffaf2" stroke-width="3" opacity=".9"/>
+  </g>
+</svg>

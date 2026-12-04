@@ -116,13 +116,13 @@ let stokYok;
 
 bolum('Menü');
 
-await adim('GET /api/menu → 6 kategori, ürünler ve masa sayısı', async () => {
+await adim('GET /api/menu → 7 kategori, ürünler ve masa sayısı', async () => {
   const yanit = await istek('GET', '/api/menu');
   durumBekle(yanit, 200);
   menu = yanit.veri;
   assert.deepEqual(
     menu.kategoriler.map((k) => k.id),
-    ['sicak-kahve', 'soguk-kahve', 'demleme', 'cay', 'tatli', 'atistirmalik'],
+    ['sicak-kahve', 'soguk-kahve', 'demleme', 'cay', 'sicak-icecek', 'tatli', 'atistirmalik'],
   );
   assert.equal(menu.masaSayisi, 12);
   assert.ok(menu.urunler.length >= 20, `Yalnızca ${menu.urunler.length} ürün var`);

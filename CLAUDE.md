@@ -59,7 +59,8 @@ wrangler.toml           pages_build_output_dir = "public", KV binding: KAFE_KV
 - Masa sayısı: 12 (`/api/menu` yanıtındaki `masaSayisi`).
 
 ### Kategori kimlikleri (sabit)
-`sicak-kahve`, `soguk-kahve`, `demleme`, `cay`, `tatli`, `atistirmalik`
+`sicak-kahve`, `soguk-kahve`, `demleme`, `cay`, `sicak-icecek`, `tatli`, `atistirmalik`
+Yeni kategori eklemek için: `functions/_lib/menu.js` (KATEGORILER + ürünler), `public/img/kategori/<id>.svg` ve `style.css`'teki `[data-kategori="<id>"]` zemin rengi. Frontend kategori listesini `/api/menu`'dan alır.
 
 ### KV veri modeli (binding: `KAFE_KV`)
 Ücretsiz plan limitleri (günde 1000 yazma / 100k okuma / 1000 list) nedeniyle **list kullanılmaz**; her gün tek bir anahtar:

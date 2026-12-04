@@ -1426,6 +1426,7 @@ input[type="radio"] {
 [data-kategori="soguk-kahve"] { --kategori-zemin: #e3e8e6; }
 [data-kategori="demleme"] { --kategori-zemin: #efe2cc; }
 [data-kategori="cay"] { --kategori-zemin: #f4ddd3; }
+[data-kategori="sicak-icecek"] { --kategori-zemin: #ecd9c6; }
 [data-kategori="tatli"] { --kategori-zemin: #f3e1dc; }
 [data-kategori="atistirmalik"] { --kategori-zemin: #efe3c6; }
 
