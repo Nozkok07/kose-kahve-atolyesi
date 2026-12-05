@@ -1,5 +1,8 @@
 # Köşe Kahve Atölyesi
 
+- **Canlı site:** https://kosekahveatolyesi.store
+- **Instagram:** https://www.instagram.com/kosekahveatolyesi/
+
 Köşe Kahve Atölyesi, kurgusal bir butik kafe için hazırlanmış bir ödev web sitesidir. Cloudflare Pages üzerinde, ücretsiz planla çalışacak şekilde tasarlanmıştır.
 
 Bu site bir ödev projesidir; işletme kurgusaldır.
@@ -121,11 +124,13 @@ npm run deploy
 npx wrangler pages secret put ADMIN_PASSWORD --project-name kose-kahve-atolyesi
 ```
 
-Komut şifreyi sizden ister. Ardından değişikliğin etkili olması için siteyi yeniden dağıtın:
+Komut şifreyi sizden ister. Şifreyi değiştirmek için aynı komutu tekrar çalıştırabilirsiniz; eski şifreyi bilmek gerekmez. Ardından değişikliğin etkili olması için siteyi yeniden dağıtın (`npm run deploy` veya `npx wrangler pages deploy public --project-name kose-kahve-atolyesi --branch main`):
 
 ```powershell
 npm run deploy
 ```
+
+Admin şifresi değiştiğinde, açık yönetici oturumları kapanır.
 
 ### Alternatif: GitHub deposunu bağlamak
 
@@ -140,6 +145,10 @@ Projeyi bir GitHub deposuna yükleyip Cloudflare Pages'e bağlayabilirsiniz.
 ### Ücretsiz plan limitleri
 
 KV ücretsiz planında günde 1.000 yazma ve 100.000 okuma hakkı vardır. Ödev ölçeğindeki kullanım için bu yeterlidir.
+
+### Özel alan adı
+
+Sitenin alan adı Hostinger'dan alınmıştır. Alan adının nameserver kayıtları Cloudflare'e yönlendirilmiştir. Cloudflare Pages projesinin **Custom domains** bölümünde kök alan adı ve `www` alt alan adı eklenmiştir. SSL sertifikasını Cloudflare otomatik olarak sağlar.
 
 ## Proje yapısı
 
@@ -174,3 +183,9 @@ scripts/       Yardımcı betikler (API duman testi)
 - KV değişiklikleri dünya genelinde yaklaşık 60 saniyede tutarlı hale gelir.
 - Masa numarası müşteri tarafından siteden seçildiği için müşteri herhangi bir masa numarasını seçebilir; yanlış masaya verilen siparişler personel tarafından yönetim panelinden iptal edilebilir.
 - Çıkış işlemi yalnızca tarayıcıdaki oturum çerezini siler; sunucu tarafında oturum kaydı tutulmaz.
+
+## Lisans
+
+Tüm hakları saklıdır. Bu proje açık kaynak değildir; kod ve içerik izinsiz kullanılamaz, kopyalanamaz veya dağıtılamaz. Ayrıntılar için `LICENSE` dosyasına bakın.
+
+© 2026 Nebi Özkök

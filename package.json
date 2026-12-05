@@ -2,6 +2,7 @@
   "name": "kose-kahve-atolyesi",
   "version": "1.0.0",
   "private": true,
+  "license": "UNLICENSED",
   "type": "module",
   "description": "Köşe Kahve Atölyesi — Cloudflare Pages + KV üzerinde butik kafe sitesi",
   "scripts": {
