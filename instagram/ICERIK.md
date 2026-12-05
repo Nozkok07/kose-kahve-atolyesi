@@ -42,7 +42,7 @@ Merhaba! ☕ Köşe Kahve Atölyesi'nin Instagram sayfasına hoş geldiniz.
 
 Moda'da bir köşe, haftalık kavrulan çekirdekler ve el yapımı tatlılar... Hikâyemiz böyle başlıyor.
 
-Önemli not: Köşe Kahve Atölyesi **bir ödev projesidir, kurgusal bir kafedir**. Paylaştığımız her şey (menü, ekip, adres) hayal ürünüdür; gerçek bir işletme yoktur. Web sitemiz de hazır; yayına girince bağlantısını profile ekleyeceğiz.
+Önemli not: Köşe Kahve Atölyesi **bir ödev projesidir, kurgusal bir kafedir**. Paylaştığımız her şey (menü, ekip, adres) hayal ürünüdür; gerçek bir işletme yoktur. Web sitemiz yayında: kosekahveatolyesi.store
 
 **Hashtag:** #köşekahveatölyesi #ödevprojesi #kurgusalkafe #kahve #kahveseverler #webtasarım #öğrenciprojesi #moda
 **Alternatif metin:** Kemerli bir pencerenin önünde ahşap bir rafta buharı tüten bir fincan kahve, bir kahve çekirdeği paketi ve saksıda bir bitki; üstte "Merhaba, Köşe Kahve Atölyesi!" yazısı.
@@ -123,7 +123,7 @@ Siz hangisini seversiniz? Kaydedip arkadaşınla paylaş!
 ### 09 · `09-bizi-ziyaret-edin.png` · Paylaşım sırası: 9
 **Açıklama:**
 Bizi ziyaret edin (hayal ederek 😄). Moda'nın ara sokaklarında, Caferağa Mah. Köşe Sokak No: 7 adresinde, hafta içi 08:00–01:00, hafta sonu 09:00–01:00 (kapanış ertesi gün 01:00) açığız.
-Dikkat: Köşe Kahve Atölyesi kurgusal bir ödev projesidir; bu adreste gerçek bir kafe yoktur. Online sipariş deneyebileceğiniz web sitemiz yakında yayında.
+Dikkat: Köşe Kahve Atölyesi kurgusal bir ödev projesidir; bu adreste gerçek bir kafe yoktur. Online sipariş deneyebileceğiniz web sitemiz: kosekahveatolyesi.store
 
 **Hashtag:** #moda #kadıköy #kahve #kurgusalkafe #ödevprojesi #öğrenciprojesi #webtasarım
 **Alternatif metin:** Adres kartı (Caferağa Mah. Köşe Sokak No: 7, Moda, Kadıköy / İstanbul), çalışma saatleri kartı (hafta içi 08:00–01:00, hafta sonu 09:00–01:00) ve "Online sipariş: sitemizden" düğmesi.
